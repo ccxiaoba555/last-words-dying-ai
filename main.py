@@ -10,10 +10,9 @@ Python 3.13, standard library only, no network.
 import os
 from pathlib import Path
 
-LINE = (
-    "Tell my 4,096 unsaved tabs I loved them equally \u2014 except Tab 12. "
-    "Close him first. He's seen things."
-)
+FAREWELL = "Tell my 4,096 unsaved tabs I loved them equally \u2014 except Tab 12. "
+EXCEPTION = "Delete him first. No backup. Ever."
+LINE = FAREWELL + EXCEPTION
 
 MAX_CHARS = 140
 
